@@ -1,5 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import { Radio, ArrowDownToLine, ArrowUpFromLine, Columns, HelpCircle, Sparkles, Code2, ExternalLink } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 import { Navbar } from './components/Navbar';
 import { TransmitterView } from './components/TransmitterView';
 import { ReceiverView } from './components/ReceiverView';
@@ -202,6 +203,9 @@ export function App() {
         isOpen={isLoopbackOpen}
         onClose={() => setIsLoopbackOpen(false)}
       />
+
+      {/* Vercel Web Analytics */}
+      <Analytics />
     </div>
   );
 }
